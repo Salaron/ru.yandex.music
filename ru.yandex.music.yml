@@ -41,8 +41,8 @@ modules:
     sources:
       - type: file
         dest-filename: Yandex_Music.deb
-        url: https://music-desktop-application.s3.yandex.net/stable/Yandex_Music_amd64_5.132.0.deb
-        sha512: 8d036a34161b0230da0506d848e1da48602b3da4adaa34b5a3bc9c191e49f4128fac438ac6a55caf8f5a6d81eaed649b316e0e4f16044dd98ef6d8e9d657c397
+        url: https://music-desktop-application.s3.yandex.net/stable/Yandex_Music_amd64_5.133.2.deb
+        sha512: 36537960e447c9bf29856c86067f29fc5d0fe09255b36ef7a8ecfe4fd6665d3d9deb07d13b95c666dafd0e59acb5c94463799ef4cfc438f0e84314ca29c673f9
         x-checker-data:
           type: electron-updater
           url: https://music-desktop-application.s3.yandex.net/stable/latest-linux.yml
